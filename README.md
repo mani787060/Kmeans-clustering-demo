@@ -53,4 +53,5 @@ Because K-Means is a distance-based algorithm (Euclidean distance), feature scal
    pip install scikit-learn pandas numpy matplotlib
 
 3. **Run the Notebook:**
+
    Execute `K-means-clustering-demo.ipynb` to see the automated scaling and clustering process in action.   
